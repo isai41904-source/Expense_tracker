@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="main">
+
+    <!-- LEFT -->
+    <div class="card">
+        <h1>Expense Tracker</h1>
+
+        <div class="balance">
+            <h2>Balance</h2>
+            <h2 id="balance">Rs.0</h2>
+        </div>
+
+        <div class="summary">
+            <div class="income">
+                <p>Income</p>
+                <span id="income">Rs.0</span>
+            </div>
+            <div class="expense">
+                <p>Expense</p>
+                <span id="expense">Rs.0</span>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- RIGHT -->
+    <div class="card">
+        <h2>Add Transaction</h2>
+
+        <input type="text" id="text" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <small id="error"></small>
+
+        <button onclick="addTransaction()">Add</button>
+
+        <h2>History</h2>
+        <ul id="list"></ul>
+    </div>
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>

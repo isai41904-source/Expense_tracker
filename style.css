@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("img.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* for Main layout */
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    flex-wrap: wrap; 
+}
+
+/* Card */
+.card {
+    width: 100%;
+    max-width: 400px;  
+    background: rgba(255, 255, 255, 0.9); /* glass effect */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* Heding */
+ h2 {
+    text-align: center;
+    color: #0f4c75;
+}
+h1{
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    color: #0f4c75;
+    text-align: center;
+
+
+}
+
+/* Balance */
+.balance {
+    background: #7ca2bb;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    color: #0f4c75;
+    
+
+}
+
+/* sumary */
+.summary {
+    display: flex;
+    gap: 10px;
+}
+
+.income, .expense {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.income {
+    background: #7ca2bb;
+    color: #0f4c75;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.expense {
+    background: #7ca2bb;
+    color: #0f4c75;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background: #0f4c75;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #219150;
+}
+
+/* History */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #0f4c75;
+
+}
+/* txt ,amount spacing */
+li span {
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+/* Delete button  */
+.delete-btn {
+    background: rgb(211, 107, 107);
+    color: white;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: auto;        
+    min-width: 60px;    
+}
+
+
+
+/* mobile  */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+        align-items: center;
+    }
+}
